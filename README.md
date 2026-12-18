@@ -668,7 +668,7 @@ The repository supports the following analyses:
 
 ## Citation
 
-Data source: NHS England. NHS oversight framework csv metadata file – Q2 2025/26 (Publication reference PRN01916, published September 9, 2025; updated December 15, 2025). Available from: NHS England. https://www.england.nhs.uk/long-read/nhs-oversight-framework-csv-metadata-file/
+Data source: NHS Choices. Comments regarding GPs and responses (XLS, 18 June 2010). In: NHS England, NHS Choices, Hospitals, Patient Comments and Ratings. data.gov.uk, https://www.data.gov.uk/dataset/73740ffe-cecb-4cba-afb9-51ea996187a1/ (Open Government Licence).
 
 
 ## Contact
